@@ -11,9 +11,10 @@
 	<groupId>com.geosync</groupId>
 	<artifactId>backend</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
-	<description/>
-	<url/>
+	<name>GeoSyncAI Backend</name>
+	<description>
+    Backend services for geospatial data integration and cadastral analysis.
+	</description>
 	<licenses>
 		<license/>
 	</licenses>
